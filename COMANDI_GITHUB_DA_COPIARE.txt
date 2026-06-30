@@ -1,0 +1,21 @@
+COMANDI DA COPIARE PER CARICARE SU GITHUB
+
+1. Crea un repository vuoto su GitHub.
+   Nome consigliato: FinancePlus360-Streamlit
+
+2. Apri terminale dentro questa cartella.
+
+3. Copia questi comandi:
+
+git init
+git add .
+git commit -m "Prima versione FinancePlus 360 Streamlit"
+git branch -M main
+git remote add origin https://github.com/TUO-UTENTE/FinancePlus360-Streamlit.git
+git push -u origin main
+
+4. Sostituisci TUO-UTENTE con il tuo nome utente GitHub.
+
+ATTENZIONE:
+Non caricare mai .streamlit/secrets.toml su GitHub.
+Il file secrets.example.toml invece si può caricare perché è solo un modello.

@@ -1,0 +1,38 @@
+{
+  "clients": [
+    {
+      "id": "cli_demo001",
+      "created_at": "2026-06-30 00:00:00",
+      "updated_at": "2026-06-30 00:00:00",
+      "ragione_sociale": "DEMO FINANCEPLUS S.R.L.",
+      "partita_iva": "00000000000",
+      "codice_fiscale": "00000000000",
+      "settore": "Servizi alle imprese",
+      "email": "demo@financeplus.tech",
+      "pec": "demo@pec.it",
+      "telefono": "",
+      "banca": "Banco BPM",
+      "stato": "In analisi",
+      "note": "Cliente dimostrativo per test."
+    }
+  ],
+  "documents": [],
+  "requests": [
+    {
+      "id": "req_demo001",
+      "created_at": "2026-06-30 00:00:00",
+      "client_id": "cli_demo001",
+      "cliente": "DEMO FINANCEPLUS S.R.L.",
+      "tipo": "Chirografario MCC",
+      "importo": 400000,
+      "banca": "Aidexa",
+      "priorita": "Alta",
+      "stato": "In lavorazione",
+      "scadenza": "",
+      "descrizione": "Richiesta demo."
+    }
+  ],
+  "scores": [],
+  "cr_analyses": [],
+  "reports": []
+}

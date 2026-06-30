@@ -1,0 +1,22 @@
+APRI PRIMA DI TUTTO
+
+Questa cartella è pronta per GitHub e Streamlit Cloud.
+
+PER PROVARLA SUL PC:
+- Windows: doppio clic su AVVIA_LOCALE_WINDOWS.bat
+- Mac/Linux: esegui avvia_locale_mac_linux.sh
+
+PER METTERLA ONLINE:
+1. Crea repository GitHub.
+2. Carica questa cartella.
+3. Usa i comandi in COMANDI_GITHUB_DA_COPIARE.txt.
+4. Vai su Streamlit Cloud.
+5. Collega il repository.
+6. Main file path: app.py.
+7. Inserisci i secrets.
+8. Deploy.
+
+ARCHIVIO:
+- Test: local
+- Consigliato: google_drive
+- Alternativa: pcloud

@@ -1,0 +1,8 @@
+{
+  "repository_name": "FinancePlus360-Streamlit",
+  "main_file": "app.py",
+  "framework": "Streamlit",
+  "storage_options": ["local", "google_drive", "pcloud"],
+  "ready_for_github": true,
+  "ready_for_streamlit_cloud": true
+}

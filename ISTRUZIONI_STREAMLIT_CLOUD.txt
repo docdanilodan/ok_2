@@ -1,0 +1,37 @@
+ISTRUZIONI STREAMLIT CLOUD
+
+1. Vai su Streamlit Cloud.
+2. Entra con GitHub.
+3. Clicca New app.
+4. Seleziona repository: FinancePlus360-Streamlit.
+5. Branch: main.
+6. Main file path: app.py.
+7. Apri Advanced settings > Secrets.
+8. Incolla la configurazione archivio.
+9. Clicca Deploy.
+
+SECRETS TEST RAPIDO:
+
+[storage]
+provider = "local"
+
+SECRETS GOOGLE DRIVE:
+
+[storage]
+provider = "google_drive"
+
+[google_drive]
+root_folder_id = "ID_CARTELLA_GOOGLE_DRIVE"
+service_account_json = """
+{ JSON SERVICE ACCOUNT }
+"""
+
+SECRETS PCLOUD:
+
+[storage]
+provider = "pcloud"
+
+[pcloud]
+access_token = "TOKEN_PCLOUD"
+root_folder_id = 0
+api_base = "https://eapi.pcloud.com"

@@ -1,0 +1,37 @@
+MAPPA CARTELLA FINANCEPLUS 360
+
+FinancePlus_360_GitHub_Streamlit_PRONTA/
+|
+|-- app.py
+|   Avvia la web app Streamlit.
+|
+|-- requirements.txt
+|   Librerie installate da Streamlit Cloud.
+|
+|-- README.md
+|   Guida principale.
+|
+|-- .gitignore
+|   Esclude secrets e file locali.
+|
+|-- .streamlit/
+|   |-- config.toml
+|   |-- secrets.example.toml
+|
+|-- financeplus/
+|   |-- storage.py   Archivio locale, Google Drive, pCloud.
+|   |-- scoring.py   Rating e scoring.
+|   |-- reports.py   Generazione PDF.
+|   |-- utils.py     Funzioni utili.
+|
+|-- docs/
+|   |-- GUIDA_INSTALLAZIONE.md
+|
+|-- sample_data/
+|   |-- demo_state.json
+|
+|-- AVVIA_LOCALE_WINDOWS.bat
+|-- avvia_locale_mac_linux.sh
+|-- COMANDI_GITHUB_DA_COPIARE.txt
+|-- ISTRUZIONI_STREAMLIT_CLOUD.txt
+|-- APRI_PRIMA_DI_TUTTO.txt
